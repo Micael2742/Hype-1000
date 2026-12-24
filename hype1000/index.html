@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11120e" />
+    <meta
+      name="description"
+      content="HYPE1000 — vista sua atitude. Streetwear, tênis e acessórios."
+    />
+    <title>HYPE1000 — Vista sua atitude</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="demo-banner">
+      <span class="demo-dot"></span>
+      VITRINE DEMONSTRATIVA — produtos, preços e informações são ilustrativos
+      <span class="demo-banner__tag">CONCEITO VISUAL</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" data-view="home" aria-label="HYPE1000 — início">
+        <span class="brand__mark"><span class="brand__letters">H<span class="brand__accent">1</span>K</span></span>
+        <span class="brand__name">HYPE<span>1000</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <button class="nav-link is-active" data-view="home">Início</button>
+        <button class="nav-link" data-view="shop">Novidades</button>
+        <button class="nav-link" data-view="shop">Roupas</button>
+        <button class="nav-link" data-view="shop">Tênis</button>
+        <button class="nav-link" data-view="about">A loja</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" aria-label="Buscar produtos" title="Buscar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        </button>
+        <button class="icon-button account-shortcut" data-view="account" aria-label="Minha conta" title="Minha conta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg>
+        </button>
+        <button class="icon-button bag-button" data-view="cart" aria-label="Sacola">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          <span class="bag-count" aria-label="0 itens">0</span>
+        </button>
+        <button class="menu-toggle icon-button" aria-label="Abrir menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+      <form class="search-bar" role="search">
+        <input type="search" placeholder="O que você procura?" aria-label="Buscar produtos" />
+        <button type="submit">Buscar <span>↗</span></button>
+      </form>
+    </header>
+
+    <main>
+      <section class="view is-visible" id="view-home" data-page="home">
+        <div class="hero">
+          <div class="hero__image" role="img" aria-label="Modelo usando roupas streetwear"></div>
+          <div class="hero__shade"></div>
+          <div class="hero__content">
+            <p class="eyebrow"><span></span> RUA É PASSARELA</p>
+            <h1>VISTA SUA<br /><em>ATITUDE.</em></h1>
+            <p class="hero__description">Peças que falam por você.<br />Chegue com presença, fique no hype.</p>
+            <button class="button button--lime" data-view="shop">EXPLORAR COLEÇÃO <span>↗</span></button>
+            <div class="hero__meta"><span>01 — 03</span><span class="hero__line"></span><span>DROP URBANO</span></div>
+          </div>
+          <div class="hero__stamp"><span>HYPE</span><strong>1000</strong><small>EST. UBERLÂNDIA</small></div>
+          <span class="hero__side-label">HYPE1000 / STREET CULTURE</span>
+        </div>
+
+        <div class="ticker" aria-label="Estilo para todos os dias">
+          <div class="ticker__track"><span>VISTA O QUE VOCÊ É</span><b>✳</b><span>STREETWEAR SEM REGRA</span><b>✳</b><span>HYPE EM CADA DETALHE</span><b>✳</b><span>VISTA O QUE VOCÊ É</span><b>✳</b><span>STREETWEAR SEM REGRA</span><b>✳</b><span>HYPE EM CADA DETALHE</span><b>✳</b></div>
+        </div>
+
+        <section class="section section--products">
+          <div class="section-heading">
+            <div><p class="eyebrow eyebrow--dark">SELEÇÃO HYPE / 001</p><h2>NA <em>ROTA.</em></h2></div>
+            <button class="text-link" data-view="shop">VER TODOS OS PRODUTOS <span>↗</span></button>
+          </div>
+          <div class="product-grid" id="home-products"></div>
+        </section>
+
+        <section class="editorial">
+          <div class="editorial__photo"></div>
+          <div class="editorial__copy">
+            <p class="eyebrow"><span></span> FEITO PRA QUEM NÃO PARA</p>
+            <h2>SEU ESTILO.<br /><em>SUAS REGRAS.</em></h2>
+            <p>Do corre de todo dia ao rolê que vira história: encontre peças com personalidade e faça cada detalhe ser seu.</p>
+            <button class="button button--outline" data-view="about">CONHEÇA A HYPE1000 <span>↗</span></button>
+            <span class="editorial__number">02 / 03</span>
+          </div>
+        </section>
+
+        <section class="benefits" aria-label="Vantagens">
+          <article><span class="benefit-icon">↗</span><div><strong>ENVIAMOS PRA TODO O BRASIL</strong><p>Entrega demonstrativa, sem checkout ativo.</p></div></article>
+          <article><span class="benefit-icon">✳</span><div><strong>CURADORIA STREET</strong><p>Peças escolhidas pra sair do comum.</p></div></article>
+          <article><span class="benefit-icon">⌂</span><div><strong>PERTINHO DE VOCÊ</strong><p>Conceito inspirado nas lojas de Uberlândia.</p></div></article>
+        </section>
+
+        <section class="newsletter">
+          <p class="eyebrow">SEMANA NOVA. HYPE NOVO.</p>
+          <h2>ENTRE NA <em>LISTA.</em></h2>
+          <p>Novidades e drops direto no seu e-mail.</p>
+          <form class="newsletter-form"><input type="email" required placeholder="Seu melhor e-mail" aria-label="Seu e-mail" /><button type="submit" aria-label="Inscrever e-mail">↗</button></form>
+          <small>Ao se inscrever, você aceita receber novidades da loja demonstrativa.</small>
+        </section>
+      </section>
+
+      <section class="view inner-view" id="view-shop" data-page="shop">
+        <div class="page-intro">
+          <p class="eyebrow eyebrow--dark">HYPE1000 / SELEÇÃO 001</p>
+          <h1>PEÇAS PRA <em>MARCAR.</em></h1>
+          <p>Do essencial ao inesperado. Encontre seu próximo favorito.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filters" role="group" aria-label="Filtrar por categoria">
+            <button class="filter-button is-selected" data-filter="Todos">Tudo <span>06</span></button>
+            <button class="filter-button" data-filter="Camisetas">Camisetas</button>
+            <button class="filter-button" data-filter="Calças">Calças</button>
+            <button class="filter-button" data-filter="Tênis">Tênis</button>
+            <button class="filter-button" data-filter="Acessórios">Acessórios</button>
+          </div>
+          <label class="sort-label">ORDENAR
+            <select id="sort-products" aria-label="Ordenar produtos"><option value="featured">Em destaque</option><option value="low">Menor preço</option><option value="high">Maior preço</option></select>
+          </label>
+        </div>
+        <div class="product-grid product-grid--shop" id="shop-products"></div>
+        <p class="demo-note">Produtos e valores criados apenas para esta apresentação.</p>
+      </section>
+
+      <section class="view inner-view" id="view-about" data-page="about">
+        <div class="about-hero">
+          <p class="eyebrow"><span></span> NÃO É SÓ ROUPA. É PRESENÇA.</p>
+          <h1>O HYPE É<br /><em>DE QUEM USA.</em></h1>
+          <p>Uma ideia de loja feita pra quem encontra seu próprio caminho — e não tem medo de vestir isso.</p>
+        </div>
+        <section class="about-story">
+          <div class="about-story__image" role="img" aria-label="Interior de uma loja de roupas"></div>
+          <div><p class="eyebrow eyebrow--dark">DE UBERLÂNDIA PRA TODO LUGAR</p><h2>A RUA É NOSSA<br /><em>INSPIRAÇÃO.</em></h2>
+            <p>A HYPE1000 representa atitude, autenticidade e liberdade de expressão. Uma curadoria de roupas, tênis e acessórios para compor seu estilo sem pedir licença.</p>
+            <p>Este site é um conceito visual. A história, os endereços e as informações desta página são fictícios e não representam dados oficiais da loja.</p>
+            <button class="button button--dark" data-view="shop">EXPLORAR PRODUTOS <span>↗</span></button>
+          </div>
+        </section>
+        <section class="stores">
+          <div class="section-heading"><div><p class="eyebrow eyebrow--dark">PONTO DE ENCONTRO</p><h2>COLA <em>AQUI.</em></h2></div><span class="stores__caption">ENDEREÇOS MERAMENTE ILUSTRATIVOS</span></div>
+          <div class="store-grid">
+            <article><span>01 / CENTRO</span><h3>HYPE1000<br />CENTRO</h3><p>Av. Afonso Pena, 000<br />Centro — Uberlândia, MG</p><small>SEG — SÁB / 10H — 19H</small></article>
+            <article><span>02 / ZONA SUL</span><h3>HYPE1000<br />SUL</h3><p>Av. Rondon Pacheco, 000<br />Saraiva — Uberlândia, MG</p><small>SEG — SÁB / 10H — 22H</small></article>
+            <article><span>03 / LESTE</span><h3>HYPE1000<br />LESTE</h3><p>Av. João Naves, 000<br />Santa Mônica — Uberlândia, MG</p><small>SEG — SÁB / 10H — 20H</small></article>
+          </div>
+        </section>
+      </section>
+
+      <section class="view inner-view account-view" id="view-account" data-page="account">
+        <div class="account-panel">
+          <div class="account-art"><span class="account-art__mark">H1K</span><p>SUA CONTA.<br /><em>SEU HYPE.</em></p><small>HYPE1000 / UBERLÂNDIA</small></div>
+          <div class="account-form-wrap">
+            <p class="eyebrow eyebrow--dark">BEM-VINDO À HYPE</p>
+            <h1 id="account-title">ENTRE NO <em>HYPE.</em></h1>
+            <p class="account-subtitle" id="account-subtitle">Acesse sua conta para continuar.</p>
+            <div class="account-tabs"><button class="is-active" data-account-mode="login">ENTRAR</button><button data-account-mode="signup">CRIAR CONTA</button></div>
+            <form id="account-form">
+              <label class="signup-field is-hidden">SEU NOME<input name="name" placeholder="Como podemos te chamar?" /></label>
+              <label>E-MAIL<input name="email" type="email" placeholder="voce@email.com" required /></label>
+              <label>SENHA<input name="password" type="password" placeholder="Mínimo de 6 caracteres" required minlength="6" /></label>
+              <a href="#" class="forgot-link">Esqueceu a senha?</a>
+              <button class="button button--dark account-submit" type="submit">ENTRAR <span>↗</span></button>
+            </form>
+            <p class="form-disclaimer">Demonstração visual: nenhum dado é enviado ou armazenado.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="view inner-view cart-view" id="view-cart" data-page="cart">
+        <div class="page-intro page-intro--compact">
+          <p class="eyebrow eyebrow--dark">SUA SELEÇÃO</p><h1>MINHA <em>SACOLA.</em></h1>
+        </div>
+        <div class="cart-content" id="cart-content"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div><a class="brand brand--footer" href="#inicio" data-view="home"><span class="brand__mark"><span class="brand__letters">H<span class="brand__accent">1</span>K</span></span><span class="brand__name">HYPE<span>1000</span></span></a><p>VISTA SUA ATITUDE.<br />FIQUE NO HYPE.</p></div>
+        <div class="footer-links"><div><strong>NAVEGAÇÃO</strong><button data-view="shop">Novidades</button><button data-view="shop">Roupas & tênis</button><button data-view="about">Sobre a HYPE</button></div><div><strong>AJUDA</strong><button data-view="about">Lojas</button><a href="mailto:contato@hype1000.example">Fale com a gente</a><button data-view="cart">Minha sacola</button></div></div>
+        <div class="footer-social"><strong>SEGUE O HYPE</strong><a href="https://instagram.com/hype1000__" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><span>UBERLÂNDIA — MG</span></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 HYPE1000 — CONCEITO DEMONSTRATIVO</span><span>FEITO PRA QUEM TEM PRESENÇA. ✳</span></div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
